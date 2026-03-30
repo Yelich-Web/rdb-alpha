@@ -37,3 +37,4 @@ ls --color=auto
 cp --help
 mv website website-boilerplate
 cp -r website-boilerplate toms-website
+ls --color=auto
