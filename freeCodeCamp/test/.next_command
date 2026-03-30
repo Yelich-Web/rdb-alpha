@@ -15,3 +15,4 @@ rm --help
 rm -r fontd
 rm -r fonts
 ls --color=auto
+touch package.json
